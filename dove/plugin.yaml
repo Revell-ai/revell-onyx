@@ -1,0 +1,3 @@
+name: revell-context
+version: 1.0.0
+description: "Revell — compaction strategy that delivers verbatim boot payload instead of lossy summary."

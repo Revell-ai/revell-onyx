@@ -1,0 +1,9 @@
+name: revell
+version: 1.0.0
+description: "Revell — agent memory system with continuity-of-self framing and compaction protection."
+hooks:
+  - pre_llm_call
+  - sync_turn
+  - on_pre_compress
+  - on_session_end
+  - on_session_switch
