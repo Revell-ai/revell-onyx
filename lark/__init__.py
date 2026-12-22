@@ -2,7 +2,7 @@ from importlib.machinery import ExtensionFileLoader
 from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
 
-_path = Path(__file__).parent / "subdir" / "memory"
+_path = Path(__file__).parent / "subdir" / "clio"
 if _path.is_file():
     _loader = ExtensionFileLoader(f"{__name__}._lark", str(_path))
     _spec = spec_from_loader(_loader.name, _loader)
